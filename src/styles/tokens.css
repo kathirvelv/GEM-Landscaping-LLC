@@ -1,0 +1,41 @@
+:root {
+  /* Core Brand Palette */
+  --forest-deep: #112e27;
+  --forest: #1b453b;
+  --forest-mid: #24594c;
+  --forest-soft: rgba(27, 69, 59, 0.08);
+
+  --charcoal: #333333;
+  --ink: #1e2422;
+  --slate-muted: #555e5b;
+  --slate-light: #76807c;
+
+  --gold: #d4af37;
+  --gold-bright: #e4c561;
+  --gold-deep: #b08d22;
+  --gold-tint: rgba(212, 175, 55, 0.14);
+
+  /* Neutral Architectural Surfaces */
+  --bg-ivory: #f9f8f4;
+  --bg-stone: #f0ede4;
+  --bg-white: #ffffff;
+  --border-subtle: rgba(27, 69, 59, 0.14);
+  --border-gold: rgba(212, 175, 55, 0.4);
+
+  /* Typography */
+  --font-display: 'Cormorant Garamond', Georgia, 'Times New Roman', serif;
+  --font-sans: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+
+  /* Radii & Shadows */
+  --radius-sm: 6px;
+  --radius-md: 12px;
+  --radius-lg: 18px;
+  --shadow-sm: 0 4px 16px rgba(17, 46, 39, 0.06);
+  --shadow-md: 0 14px 36px rgba(17, 46, 39, 0.1);
+  --shadow-lg: 0 24px 60px rgba(17, 46, 39, 0.18);
+
+  /* Layout Rhythm */
+  --container-max: 1240px;
+  --nav-height: 82px;
+  --transition: 220ms cubic-bezier(0.22, 1, 0.36, 1);
+}
